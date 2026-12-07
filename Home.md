@@ -1,5 +1,10 @@
 [Welcome to the RemoveWindowsAI wiki!](https://github.com/barionleg/RemoveWindowsAI/wiki/Home/)
 
+https://www.youtube.com/watch?v=ns9AemkKaFs
+
+<img width="647" height="432" alt="image" src="https://github.com/user-attachments/assets/161a4d6b-8fb3-41dc-b51e-2396bad0ac5a" />
+
+
 
 https://web.archive.org/web/20260918132526/https://github.com/zoicware/RemoveWindowsAI/tree/main
 
