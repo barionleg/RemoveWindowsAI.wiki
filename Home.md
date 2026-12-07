@@ -5,3 +5,6 @@ https://web.archive.org/web/20260918132526/https://github.com/zoicware/RemoveWin
 
 https://web.archive.org/web/20260917153337/https://github.com/zoicware/RemoveWindowsAI/forks
 
+https://web.archive.org/web/20260918132730/https://github.com/zoicware
+
+
